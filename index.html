@@ -11,7 +11,7 @@
 <body>
 
     <!-- nav section -->
-    <nav>
+    <nav class="max-width">
         <img src="./assets/logo.png" alt="">
 
         <div>
@@ -30,13 +30,62 @@
 
     <!-- hero section -->
     <main>
-        <section class="hero-section">
-            <div>
-            <h1>Code.Connect.Create</h1>
-            <p>Join 4000+ engineres, and builders at the premier developer conference fo 2026. Three days of
-                cotting-edge talks, hands-on workshops, and meaningful connections.</p>
+        <section class="hero-section max-width">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Code.Connect.Create</h1>
+                    <p>Join 4000+ engineres, and builders at the premier developer conference fo 2026. Three days of
+                        cotting-edge talks, hands-on workshops, and meaningful connections.</p>
+                </div>
+                <button class="btn">Register Now</button>
             </div>
-            <button class="btn">Register Now</button>
+        </section>
+
+        <!-- speakers sections -->
+        <section class="speakers">
+            <div class="max-width">
+
+                <div class="section-header">
+                    <h2>Meet the Speakers</h2>
+                </div>
+
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <img src="./assets/andrej.png" alt="andrej karpathy's picture">
+                        <div class="speaker-content">
+                            <p class="speaker-tag">AI/ML</p>
+                            <h3>Andrej karpathy</h3>
+                            <p>Pretraining team, Anthropic</p>
+                        </div>
+                    </div>
+                    <div class="speaker-card">
+                        <img src="./assets/demis.png" alt="demis Hassabis's picture">
+                        <div class="speaker-content">
+                            <p class="speaker-tag">CLOUD & DEVOPS</p>
+                            <h3>Demis Hassabis</h3>
+                            <p>Co-Founder and CEO, Google DeepMind</p>
+                        </div>
+                    </div>
+
+                    <div class="speaker-card">
+                        <img src="./assets/gary.png" alt="gart marcus's picture">
+                        <div class="speaker-content">
+                            <p class="speaker-tag">FRONTEND</p>
+                            <h3>Gary Marcus</h3>
+                            <p>Staff Engineer, Vercel</p>
+                        </div>
+                    </div>
+
+                    <div class="speaker-card">
+                        <img src="./assets/mustafa.png" alt="mustafa's picture">
+                        <div class="speaker-content">
+                            <p class="speaker-tag">SECURITY</p>
+                            <h3>Mustafa</h3>
+                            <p>CEO of Microsoft AI</p>
+                        </div>
+                    </div>
+
+                </div>
         </section>
 
     </main>

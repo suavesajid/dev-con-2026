@@ -15,6 +15,11 @@
     border-radius: 8px;
     cursor: pointer;
 }
+.max-width{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
 
 nav {
     display: flex;
@@ -40,17 +45,22 @@ button:hover {
 }
 
 /* hero section */
-.hero-section{
+
+.container{
     background-image: url(./assets/banner.jpg), linear-gradient(rgba(0,0,0,0.5));
     background-size: cover;
     background-position: center;
     color: white;
     min-height: 90vh;
+
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
     text-align: center;
+}
+.hero-content{
+    max-width: 600px;
 }
 .hero-section h1{
     font-size: 72px;
@@ -66,4 +76,58 @@ button:hover {
 }
 .hero-section button{
     margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* speakers section */
+.speakers{
+    padding: 50px;
+}
+.section-header{
+    font-size: 24px;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.speakers-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.speaker-card{
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.speaker-card:hover{
+    transform: translateY(-8px);
+    border:1px solid #4f46e5;
+    background-color: #74898d;
+    color: white;
+}
+.speaker-card img {
+    width: 100%;
+    display: block;
+}
+.speaker-content{
+    padding: 20px;
+}
+.speaker-tag{
+    font-size: 16px;
+    font-weight: 500;
+    color:#143681;
+
+}
+.speaker-card h3{
+    margin: 5px 0;
+    font-size:24px;
+    font-weight:700;
+}
+.speaker-card p{
+    font-size:15px;
+    line-height:1.6;
 }
