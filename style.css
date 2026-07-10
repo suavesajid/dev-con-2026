@@ -35,3 +35,35 @@ nav ul li a {
     color: rgb(19, 121, 236);
     font-weight: 500;
 }
+button:hover {
+    background-color: darkblue;
+}
+
+/* hero section */
+.hero-section{
+    background-image: url(./assets/banner.jpg), linear-gradient(rgba(0,0,0,0.5));
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.hero-section h1{
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 100px;
+}
+.hero-section p{
+    max-width: 700px;
+    font-size: 18px;
+    line-height: 1.2;
+    margin-top: 20px;
+}
+.hero-section button{
+    margin-bottom: 40px;
+}
