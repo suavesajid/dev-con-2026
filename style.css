@@ -131,3 +131,71 @@ button:hover {
     font-size:15px;
     line-height:1.6;
 }
+
+/* price section */
+.price-header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.price-header h1{
+    font-size: 44px;
+}
+.price-section{
+    margin-top: 50px;
+    padding: 0 50px;
+}
+.price-grid{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.price-card{
+    border: 1px solid rgb(53, 53, 167);
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #e6e6e6;
+}
+.price-part{
+margin-bottom: 20px;
+}
+.price-number{
+    font-size: 50px;
+}
+.price-card ul{
+    padding: 20px;
+}
+.price-card ul li{
+    line-height: 1.8;
+}
+.price-card button{
+    display: block;
+    width: 100%;
+}
+.featured-card{
+    background:rgb(34, 39, 43);
+    color:white;
+    transform:scale(1.05);
+    box-shadow:0 20px 40px rgba(79,70,229,.3);
+
+}
+.featured-card .btn{
+    background:rgb(191, 173, 224);
+    color:#222136;
+}
+.price-card{
+    position:relative;
+}
+
+.badge{
+    position:absolute;
+    top:-12px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#3523da;
+    color:white;
+    padding:10px 16px;
+    border-radius:999px;
+    font-size:14px;
+    font-weight:600;
+}
